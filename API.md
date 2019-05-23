@@ -1,5 +1,5 @@
 This section is the documentation for API used between Sielo Lydhor module. It explains how these following API works:
- * [WebEngine API](API-WebEngine): This API is designed to use any web engine under Sielo. Its main attributes are:
+ * [WebEngine API](WebEngine-API): This API is designed to use any web engine under Sielo. Its main attributes are:
    * Easy to learn an implement under other source code than Sielo.
    * Easy to apply to a web engine.
  * Sielo API: This API is designed to use Sielo core under other projects. Its main attributes are easy to learn an implement under other source code than Sielo.
