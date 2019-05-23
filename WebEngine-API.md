@@ -105,10 +105,26 @@ This object contains a list of key-value couple that must be given to the `WebEn
 
 #### Boolean policy
 
-This following list contains all of policy attributes that have to be specified with a boolean. This list is packaged in the source code under an enumerator named PagePolicyBoolean
+This following list contains all of the policy attributes that have to be specified with a boolean. This list is packaged in the source code under an enumerator named PagePolicyBoolean
 
 | Name | Description |
 | ---- | :---------- |
 || // TODO: Implements the table |
 
+#### Level policy
+
+This following list contains all of the policy attributes that have to be specified with a value gradient. This list is packaged in the source code under an enumerator named PagePolicyBoolean
+
+| Name | Description | Values |
+| ---- | :---------- | ------ |
+|| // TODO: Implements the table ||
+
 ### Methods
+
+#### `addBooleanPolicy(PagePolicyBoolean policy, bool value)`
+
+#### `bool booleanPolicy(PagePolicyBoolean policy)`
+
+#### `addLevelPolicy(PagePolicyValue policy, uint level)`
+
+#### `uint levelPolicy(PagePolicyValue policy)`
