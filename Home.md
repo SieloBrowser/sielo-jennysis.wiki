@@ -4,11 +4,11 @@ Here you can find any pieces of information about compile, customize or develop 
 
 # Build sielo
 
-Sielo Lydhor is already as a concept state. As a consequence, you can't currently build Sielo.
+Sielo Jennysis is already as a concept state. As a consequence, you can't currently build Sielo.
 
 # Customize sielo
 
-Sielo Lydhor concept is based on the idea of customization. As a consequence, an easy to use and rich API is provided by the software. This API is based on the CSS API. As a consequence, Sielo can be customized as en simple web page.
+Sielo Jennysis concept is based on the idea of customization. As a consequence, an easy to use and rich API is provided by the software. This API is based on the CSS API. As a consequence, Sielo can be customized as en simple web page.
 
 # Develop sielo
 
