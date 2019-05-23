@@ -19,7 +19,15 @@ named `WebEngine`. These objects are defined as follows:
 
 This object manages all process used by this web engine. It is able to create and kill any process and view processor and memory use for each of these.
 
-### Parameters
+### Error codes
+
+If errors occur when the object is in use, it last will emit an error that can be available when calls `pullError` function. Errors codes are an enumerator entry and the type is named WebProcessErrorCode.
+
+| Name | Description |
+| ---- | :---------- |
+| NO_ERROR | No error occurs from the beginning of this object life or the error was already pulled. |
+| NOT_IMPLEMENTED_ERROR | The current web engine does not have the called feature available |
+| NO_PAGE_ERROR | The current web engine does not currently have loaded web page |
 
 ### Methods
 
@@ -31,14 +39,26 @@ Make a new instance of a WebProcess (i. e. load a new web engine) and enable any
 
 Destroy the current WebProcess. This function needs to unload the web engine if it is dynamically loaded or loaded from another executable.
 
-#### winId
+#### `WID winId()`
 
 Return the current window id. This id has the same type of name between operating system.
 
-The return value's type is called winId and it is a alias type name for:
+The return value's type is called WID and it is an alias type name for:
  * HWND under Microsoft Windows platform
  * long under Xorg/Wayland platform
  * int under Apple MacOS
+
+#### `bool loadPage(String url)`
+
+Load a page from a given URL. If the request succeeds, it returns true (the event pageLoadState will be sent when the page loading state change).
+
+#### `String getSource()`
+
+Return the current page source code. If no web page is loaded, this function returns an empty string.
+
+#### `bool refresh()`
+
+Refresh the page. If the page is successfully refreshed, the function returns true. If an error occurs or the page is not loaded, this function returns false. See `Error codes` section for more information.
 
 ### Events
 
