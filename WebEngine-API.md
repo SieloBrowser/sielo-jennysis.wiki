@@ -23,6 +23,23 @@ This object manages all process used by this web engine. It is able to create an
 
 ### Methods
 
+#### Constructor
+
+Make a new instance of a WebProcess (i. e. load a new web engine) and enable any communication between the program and the web engine.
+
+#### Destructor
+
+Destroy the current WebProcess. This function needs to unload the web engine if it is dynamically loaded or loaded from another executable.
+
+#### winId
+
+Return the current window id. This id has the same type of name between operating system.
+
+The return value's type is called winId and it is a alias type name for:
+ * HWND under Microsoft Windows platform
+ * long under Xorg/Wayland platform
+ * int under Apple MacOS
+
 ### Events
 
 ## The `WebView` object
