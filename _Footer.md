@@ -1,0 +1,1 @@
+**Sielo browser** is an open source web browser shared under the MIT license. See [here](https://opensource.org/licenses/MIT) for more information.
